@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "litemaprint",
+  "version": "${version}",
+  "name": "LitemaPrint Auto",
+  "description": "Auto-printer cho Litematica: đặt đúng hướng trong phạm vi 5 block, mở menu bằng Shift phải và bắt buộc ngồi xuống mới đặt block.",
+  "authors": [
+    "BuilderVN"
+  ],
+  "contact": {
+    "homepage": "https://github.com/your-username/litemaprint",
+    "sources": "https://github.com/your-username/litemaprint"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.litemaprint.AutoPrinterMod"
+    ]
+  },
+  "mixins": [
+    "litemaprint.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "litematica": "*",
+    "malilib": "*"
+  }
+}
